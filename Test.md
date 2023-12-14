@@ -1,0 +1,1 @@
+Testpin (2) pulled to GND activates all Pixels (! I~= 650mA, V=5V)
