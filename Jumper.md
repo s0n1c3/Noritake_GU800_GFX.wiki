@@ -1,0 +1,1 @@
+On top of J1 is R1 solder bridge, same with J2 R2 but below
